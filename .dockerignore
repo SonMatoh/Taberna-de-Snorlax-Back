@@ -1,0 +1,23 @@
+# =============================================================================
+# La Taberna de Snorlax - Backend Docker ignore
+# =============================================================================
+
+target/
+.mvn/
+*.iml
+.idea/
+.git/
+*.log
+
+# Entorno y secretos (nunca entran en la imagen)
+.env
+.env.*
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+*.swp
+*.swo
+*~
